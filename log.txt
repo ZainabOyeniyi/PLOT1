@@ -1,0 +1,7 @@
+Array
+(
+    [room_type] => super
+    [checkin] => 2025-06-19
+    [checkout] => 2025-06-21
+    [available_rooms] => 
+)
